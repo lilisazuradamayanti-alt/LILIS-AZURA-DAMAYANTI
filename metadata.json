@@ -1,0 +1,7 @@
+{
+  "name": "ORCHID HARI INI",
+  "description": "Sistem manajemen visite dokter komprehensif untuk pemantauan pasien, tanda vital, riwayat alergi, dan manajemen tenaga medis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
